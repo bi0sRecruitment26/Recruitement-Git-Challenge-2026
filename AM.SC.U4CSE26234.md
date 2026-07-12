@@ -4,6 +4,6 @@ I studied in amrita vidyalayam, Thrissur before coming here for my first year
 Ive been interested in cybersec since i was in 9th and love CTFs
 I also enjoy playing indie games and stuff and programming
 
-Heres the commit has of the commit i made with the text file having my name:
+Heres the commit hash of the commit i made with the text file having my name:
 4d1ae4ae2594aecb38140087f854000f6917e61d
  

@@ -22,4 +22,4 @@ NOTE: Please use preview in vscode for this md file as you may find it confusing
     Adds markdown file to the repository and creates a commit. Now there are two branches-main and vaibhava-krishna which are merged together and have 3 commits in total.
 7. > git reset 33f60fc
 
-    Resets the recent commit I've done while mentioning my favorite dish. It's commit hash: 33f60fc5f25db68b397175450a1b17508eae8891. Now the commit tree only has the last commit at commands.md.
+    Resets the recent commit I've done while mentioning my favorite dish. It's commit hash: 2252c9444ae843257acd1b70b0a6a4dea493e4f8. Now the commit tree only has the last commit at commands.md.

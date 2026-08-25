@@ -31,4 +31,4 @@ That's it you're done!
 - Make sure to do these steps in order, if you mess up somewhere you can always reset the repository to the initial state and start over.
 - Words writen in Bold are the keywords you can expect to search online and know the meanings as well as uses for.
 - Vadlakunta Jaya Racha Vaibhava Krishna
-- Masala Pav Bhaji
+- Masala Pav
